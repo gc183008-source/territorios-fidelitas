@@ -1,0 +1,6 @@
+Territorios Fidélitas · versión 5
+
+Para uso local: abra index.html en Chrome o Edge.
+Para publicación: suba el contenido de esta carpeta a un alojamiento web estático HTTPS, conservando nombres y directorios. No requiere servidor Python, servicios de IA ni inicio de sesión.
+Los enlaces de ubicación abren servicios externos y requieren internet.
+El respaldo PNG incluye las zonas de influencia conocidas.
